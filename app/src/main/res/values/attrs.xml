@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="MailValidator">
+        <attr name="underlineErrorColor" format="color"/>
+        <attr name="underlineSuccessColor" format="color"/>
+        <attr name="textError" format="string"/>
+    </declare-styleable>
+
+    <declare-styleable name="DniValidator">12
+        <attr name="underlineErrorColor"/>
+        <attr name="underlineSuccessColor"/>
+        <attr name="textError"/>
+    </declare-styleable>
+</resources>

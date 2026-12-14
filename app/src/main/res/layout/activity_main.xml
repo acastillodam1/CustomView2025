@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <campalans.m8.customview2025.OddEvenEditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <campalans.m8.customview2025.EmailValidatorView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:textError="Email Incorrecte"
+        app:underlineErrorColor="@color/red"
+        app:underlineSuccessColor="@color/green" />
+
+    <campalans.m8.customview2025.DniValidatorView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:textError="DNI Incorrecte"
+        app:underlineErrorColor="@color/red"
+        app:underlineSuccessColor="@color/green" />
+</LinearLayout>
